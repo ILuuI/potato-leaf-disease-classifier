@@ -4,7 +4,6 @@
 
 [![Language: Python 3.9+](https://img.shields.io/badge/Language-Python%203.9%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Framework: PyTorch 2.0+](https://img.shields.io/badge/Framework-PyTorch%202.0%2B-C23B20?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ILuuI/potato-leaf-disease-classifier/blob/main/notebooks/efficientnetb0_potato_leaf_sorter.ipynb)
 
